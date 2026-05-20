@@ -1,0 +1,954 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white m-0 p-0" >
+    <header class="w-full bg-white shadow-sm sticky top-0 z-50">
+
+  <div class="max-w-7xl mx-auto flex items-center justify-between px-8 py-5">
+
+    <h1 class="text-4xl font-extrabold text-green-500">
+      ED Review
+    </h1>
+
+    <nav class="hidden md:flex items-center gap-10 font-semibold text-2xl text-gray-700">
+
+      <a href="#" class="hover:text-green-500 transition">Home</a>
+      <a href="#" class="hover:text-green-500 transition">Courses</a>
+      <a href="#" class="hover:text-green-500 transition">Internships</a>
+      <a href="#" class="hover:text-green-500 transition">Reviews</a>
+      <a href="#" class="hover:text-green-500 transition">Contact</a>
+
+    </nav>
+
+    <button class="bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-xl font-bold shadow-lg transition">
+      Get Started
+    </button>
+
+  </div>
+
+</header>
+
+
+<div class="relative w-full min-h-[90vh] md:min-h-screen overflow-hidden">
+
+  <!-- Background Image -->
+  <img 
+    src="discussion.avif" 
+    class="absolute inset-0 w-full h-full object-cover object-center md:object-center"
+    alt="background image"
+  >
+
+  <!-- Dark Gradient Overlay -->
+  <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-purple-900/60 to-purple-600/50"></div>k  <!-- Text Content -->
+  <div class="relative z-10 flex flex-col justify-center h-full max-w-6xl mx-auto px-6">
+    
+    <h1 class="text-4xl sm:text-5xl md:text-7xl leading-tight text-white font-extrabold">
+      To be the best,
+    </h1>
+
+    <h1 class="text-7xl md:text-8xl text-green-400 font-extrabold mt-4">
+      Choose the best.
+    </h1>
+
+    <p class="text-white/90 text-lg md:text-2xl mt-6 max-w-2xl leading-relaxed">
+      company reviews, course reviews, internship
+    </p>
+
+    <!-- Search Bar -->
+    <div class="mt-10 flex flex-col md:flex-row w-full max-w-2xl gap-4">
+
+  <input 
+    type="text"
+    placeholder="Search internships, courses, universities..."
+    class="flex-1 px-6 py-4 rounded-2xl text-lg outline-none shadow-xl"
+  >
+
+  <button class="bg-green-500 hover:bg-green-600 px-8 py-4 rounded-2xl text-white font-bold shadow-xl transition">
+    Search
+  </button>
+
+</div>
+  </div>
+
+</div>
+
+<!-- Categories Section -->
+<div class="bg-gray-100 py-16">
+
+    <!-- Heading -->
+    <div class="text-center mb-12">
+        <h1 class="text-5xl font-extrabold text-gray-800">
+            Explore Categories
+        </h1>
+
+        <p class="text-gray-500 mt-4 text-lg">
+            Discover the best educational resources and services
+        </p>
+    </div>
+
+    <!-- Cards -->
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 px-6 py-16 ">
+
+        <!-- Card 1 -->
+        <div class="bg-white border-black rounded-3xl shadow-xl overflow-hidden hover:scale-105 transition duration-300 text-center p-8 border-2">
+
+            <img 
+                src="degree.png" 
+                class="w-32 h-32 mx-auto object-contain"
+                alt="college"
+            >
+
+            <h2 class="font-bold text-2xl text-gray-800 mt-6">
+                College & Universities
+            </h2>
+
+            
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white border-black rounded-3xl shadow-xl overflow-hidden hover:scale-105 transition duration-300 text-center p-8 border-2">
+
+            <img 
+                src="courses.png" 
+                class="w-32 h-32 mx-auto object-contain"
+                alt="courses"
+            >
+
+            <h2 class="font-bold text-2xl text-gray-800 mt-6">
+                Courses & Classes
+            </h2>
+
+           
+
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white border-black rounded-3xl shadow-xl overflow-hidden hover:scale-105 transition duration-300 text-center p-8 border-2">
+
+            <img 
+                src="education.png" 
+                class="w-32 h-32 mx-auto object-contain"
+                alt="services"
+            >
+
+            <h2 class="font-bold text-2xl text-gray-800 mt-6">
+                Educational Services
+            </h2>
+
+            
+
+        </div>
+
+    </div>
+
+    <div>
+
+    <h1 class="text-5xl font-bold text-center p-6">Lattest internship</h1>
+</div>
+<div class="items-center justify-between">
+<div class="flex flex-wrap justify-center gap-4 px-6 py-8">
+
+    <button class="bg-purple-800 hover:bg-purple-900 text-white px-8 py-4 rounded-2xl flex items-center gap-3 shadow-lg">
+
+        <img 
+          src="user.png" 
+          class="w-6 h-6"
+          alt="admin icon"
+        >
+
+        <span class="font-bold text-lg">
+            Accounting
+        </span>
+
+    </button>
+
+      <button class="  text-black px-8 py-4 rounded-2xl flex items-center gap-3 shadow-lg">
+
+        <img 
+          src="analysis.png" 
+          class="w-6 h-6"
+          alt="admin icon"
+        >
+
+        <span class="font-bold text-lg">
+            Marketting
+        </span>
+
+    </button>
+
+     <button class="  text-black px-8 py-4 rounded-2xl flex items-center gap-3 shadow-lg">
+
+        <img 
+          src="administrator.png" 
+          class="w-6 h-6"
+          alt="admin icon"
+        >
+
+        <span class="font-bold text-lg">
+            Engineer
+        </span>
+
+    </button>
+
+    <button class="  text-black px-8 py-4 rounded-2xl flex items-center gap-3 shadow-lg">
+
+        <img 
+          src="translation.png" 
+          class="w-6 h-6"
+          alt="admin icon"
+        >
+
+        <span class="font-bold text-lg">
+            Translator
+        </span>
+
+    </button>
+
+     <button class="  text-black px-8 py-4 rounded-2xl flex items-center gap-3 shadow-lg">
+
+        <img 
+          src="design-tools.png" 
+          class="w-6 h-6"
+          alt="admin icon"
+        >
+
+        <span class="font-bold text-lg">
+            Graphic Design
+        </span>
+
+    </button>
+
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 px-4 md:px-6 max-w-7xl mx-auto py-16">
+
+    <!-- Card 1 -->
+    <div class="bg-white border-2 border-black rounded-3xl p-6 md:p-10 shadow-xl hover:-translate-y-2 transition duration-300 w-full">
+
+        <!-- Top Content -->
+        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-5">
+
+            <img 
+              class="w-16 h-16 md:w-20 md:h-20 p-3 bg-purple-100 rounded-xl" 
+              src="search.png"
+              alt="icon"
+            >
+
+            <h1 class="text-xl md:text-2xl font-bold text-gray-800 leading-snug">
+                Commercial Industrial Placement
+            </h1>
+
+        </div>
+
+        <!-- First Line -->
+        <div class="flex flex-col sm:flex-row gap-4 sm:gap-8 mt-6">
+
+            <div class="flex items-center gap-2">
+                <img class="w-5 h-5 md:w-6 md:h-6" src="box.png" alt="company">
+                <p class="text-base md:text-lg font-semibold text-gray-600">
+                    Google
+                </p>
+            </div>
+
+            <div class="flex items-center gap-2">
+                <img class="w-5 h-5 md:w-6 md:h-6" src="calendar.png" alt="calendar">
+                <p class="text-base md:text-lg font-semibold text-gray-600">
+                    Internship (10 months+)
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Second Line -->
+        <div class="flex items-center gap-3 mt-5">
+            <img class="w-5 h-5 md:w-6 md:h-6" src="bitcoin.png" alt="bitcoin">
+
+            <p class="text-base md:text-lg font-semibold text-gray-600">
+                10 coins
+            </p>
+        </div>
+
+        <!-- Buttons -->
+        <div class="flex flex-col sm:flex-row gap-4 mt-8">
+
+            <button class="w-full sm:w-auto bg-green-500 hover:bg-green-600 text-white font-bold px-6 py-4 rounded-2xl shadow-lg text-base md:text-lg transition">
+                Apply now
+            </button>
+
+            <button class="w-full sm:w-auto text-black font-bold px-6 py-4 rounded-2xl shadow-lg border-2 text-base md:text-lg hover:bg-gray-100 transition">
+                View Program
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-white border-2 border-black rounded-3xl p-6 md:p-10 shadow-xl hover:-translate-y-2 transition duration-300 w-full">
+
+        <!-- Top Content -->
+        <div class="flex flex-col sm:flex-row items-start sm:items-center gap-5">
+
+            <img 
+              class="w-16 h-16 md:w-20 md:h-20 p-3 bg-purple-100 rounded-xl" 
+              src="jio logo.png"
+              alt="icon"
+            >
+
+            <h1 class="text-xl md:text-2xl font-bold text-gray-800 leading-snug">
+                Commercial Industrial Placement
+            </h1>
+
+        </div>
+
+        <!-- First Line -->
+        <div class="flex flex-col sm:flex-row gap-4 sm:gap-8 mt-6">
+
+            <div class="flex items-center gap-2">
+                <img class="w-5 h-5 md:w-6 md:h-6" src="box.png" alt="company">
+
+                <p class="text-base md:text-lg font-semibold text-gray-600">
+                    Google
+                </p>
+            </div>
+
+            <div class="flex items-center gap-2">
+                <img class="w-5 h-5 md:w-6 md:h-6" src="calendar.png" alt="calendar">
+
+                <p class="text-base md:text-lg font-semibold text-gray-600">
+                    Internship (10 months+)
+                </p>
+            </div>
+
+        </div>
+
+        <!-- Second Line -->
+        <div class="flex items-center gap-3 mt-5">
+            <img class="w-5 h-5 md:w-6 md:h-6" src="bitcoin.png" alt="bitcoin">
+
+            <p class="text-base md:text-lg font-semibold text-gray-600">
+                10 coins
+            </p>
+        </div>
+
+        <!-- Buttons -->
+        <div class="flex flex-col sm:flex-row gap-4 mt-8">
+
+            <button class="w-full sm:w-auto bg-green-500 hover:bg-green-600 text-white font-bold px-6 py-4 rounded-2xl shadow-lg text-base md:text-lg transition">
+                Apply now
+            </button>
+
+            <button class="w-full sm:w-auto text-black font-bold px-6 py-4 rounded-2xl shadow-lg border-2 text-base md:text-lg hover:bg-gray-100 transition">
+                View Program
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+</div>
+
+
+
+ 
+  <!-- Swiper CSS -->
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <style>
+    .swiper {
+      padding-bottom: 60px;
+    }
+
+    .swiper-pagination-bullet {
+      width: 12px;
+      height: 12px;
+      background: #d8b4fe;
+      opacity: 1;
+    }
+
+    .swiper-pagination-bullet-active {
+      background: #6d28d9;
+      width: 30px;
+      border-radius: 20px;
+    }
+  </style>
+
+
+
+
+  
+ <!-- Heading -->
+<div class="text-center mb-16">
+  <h1 class="text-6xl font-bold">
+    Courses We Offer
+  </h1>
+</div>
+
+<!-- Swiper Container -->
+<div class="max-w-7xl mx-auto px-6">
+
+  <div class="swiper mySwiper overflow-hidden pb-20">
+
+    <div class="swiper-wrapper">
+
+      <!-- Card 1 -->
+      <div class="swiper-slide">
+
+        <div class="bg-white rounded-3xl border-4 border-black overflow-hidden h-full">
+
+          <div class="p-10">
+
+            <div class="flex items-start gap-5">
+
+              <img
+                src="data-science.png"
+                alt="logo"
+                class="w-24 h-24 rounded-2xl"
+              >
+
+              <div>
+                <h2 class="text-3xl font-bold">
+                  Data Science
+                </h2>
+
+                <p class="text-gray-500 mt-2 text-lg">
+                  Acmegrade
+                </p>
+              </div>
+
+            </div>
+
+            <div class="flex justify-between items-center mt-10">
+
+              <div class="flex items-center gap-2 text-gray-600 text-lg">
+                <span>📍</span>
+                <p>Mumbai, India</p>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <span class="text-green-500 text-xl">★</span>
+
+                <p class="text-green-500 font-bold text-lg">
+                  4.9
+                </p>
+
+                <p class="text-gray-500 text-lg">
+                  (345 Reviews)
+                </p>
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="border-t-4 border-black px-8 py-6 flex justify-between items-center">
+
+            <p class="text-gray-700 text-lg">
+              • Beginner Level Course
+            </p>
+
+            <button class="text-green-600 font-bold text-lg hover:underline">
+              View Details
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Card 2 -->
+      <div class="swiper-slide h-auto">
+
+        <div class="bg-white rounded-3xl border-4 border-black overflow-hidden h-full flex flex-col">
+
+          <div class="p-10 flex-1">
+
+            <div class="flex items-start gap-5">
+
+              <img
+                src="data-science.png"
+                class="w-24 h-24 rounded-2xl object-cover"
+              >
+
+              <div>
+                <h2 class="text-3xl font-bold">
+                  AI Engineering
+                </h2>
+
+                <p class="text-gray-500 mt-2 text-lg">
+                  Acmegrade
+                </p>
+              </div>
+
+            </div>
+
+            <div class="flex justify-between items-center mt-10">
+
+              <div class="flex items-center gap-2 text-gray-600 text-lg">
+                <span>📍</span>
+                <p>Delhi, India</p>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <span class="text-green-500 text-xl">★</span>
+
+                <p class="text-green-500 font-bold text-lg">
+                  4.8
+                </p>
+
+                <p class="text-gray-500 text-lg">
+                  (410 Reviews)
+                </p>
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="border-t-4 border-black px-8 py-6 flex justify-between items-center">
+
+            <p class="text-gray-700 text-lg">
+              • Intermediate Course
+            </p>
+
+            <button class="text-green-600 font-bold text-lg hover:underline">
+              View Details
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Card 3 -->
+      <div class="swiper-slide">
+
+        <div class="bg-white rounded-3xl border-4 border-black overflow-hidden h-full flex flex-col">
+
+          <div class="p-10">
+
+            <div class="flex items-start gap-5">
+
+              <img
+                src="data-science.png"
+                class="w-24 h-24 rounded-2xl"
+              >
+
+              <div>
+                <h2 class="text-3xl font-bold">
+                  Web Development
+                </h2>
+
+                <p class="text-gray-500 mt-2 text-lg">
+                  Acmegrade
+                </p>
+              </div>
+
+            </div>
+
+            <div class="flex justify-between items-center mt-10">
+
+              <div class="flex items-center gap-2 text-gray-600 text-lg">
+                <span>📍</span>
+                <p>Bangalore, India</p>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <span class="text-green-500 text-xl">★</span>
+
+                <p class="text-green-500 font-bold text-lg">
+                  4.7
+                </p>
+
+                <p class="text-gray-500 text-lg">
+                  (298 Reviews)
+                </p>
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="border-t-4 border-black px-8 py-6 flex justify-between items-center">
+
+            <p class="text-gray-700 text-lg">
+              • Beginner Level Course
+            </p>
+
+            <button class="text-green-600 font-bold text-lg hover:underline">
+              View Details
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Card 4 -->
+      <div class="swiper-slide">
+
+        <div class="bg-white rounded-3xl border-4 border-black overflow-hidden h-full">
+
+          <div class="p-10">
+
+            <div class="flex items-start gap-5">
+
+              <img
+                src="data-science.png"
+                class="w-24 h-24 rounded-2xl"
+              >
+
+              <div>
+                <h2 class="text-3xl font-bold">
+                  Graphic Design
+                </h2>
+
+                <p class="text-gray-500 mt-2 text-lg">
+                  Acmegrade
+                </p>
+              </div>
+
+            </div>
+
+            <div class="flex justify-between items-center mt-10">
+
+              <div class="flex items-center gap-2 text-gray-600 text-lg">
+                <span>📍</span>
+                <p>Hyderabad, India</p>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <span class="text-green-500 text-xl">★</span>
+
+                <p class="text-green-500 font-bold text-lg">
+                  4.6
+                </p>
+
+                <p class="text-gray-500 text-lg">
+                  (250 Reviews)
+                </p>
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="border-t-4 border-black px-8 py-6 flex justify-between items-center">
+
+            <p class="text-gray-700 text-lg">
+              • Professional Course
+            </p>
+
+            <button class="text-green-600 font-bold text-lg hover:underline">
+              View Details
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Card 5 -->
+      <div class="swiper-slide">
+
+        <div class="bg-white rounded-3xl border-4 border-black overflow-hidden h-full">
+
+          <div class="p-10">
+
+            <div class="flex items-start gap-5">
+
+              <img
+                src="data-science.png"
+                class="w-24 h-24 rounded-2xl"
+              >
+
+              <div>
+                <h2 class="text-3xl font-bold">
+                  Cyber Security
+                </h2>
+
+                <p class="text-gray-500 mt-2 text-lg">
+                  Acmegrade
+                </p>
+              </div>
+
+            </div>
+
+            <div class="flex justify-between items-center mt-10">
+
+              <div class="flex items-center gap-2 text-gray-600 text-lg">
+                <span>📍</span>
+                <p>Pune, India</p>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <span class="text-green-500 text-xl">★</span>
+
+                <p class="text-green-500 font-bold text-lg">
+                  4.9
+                </p>
+
+                <p class="text-gray-500 text-lg">
+                  (520 Reviews)
+                </p>
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="border-t-4 border-black px-8 py-6 flex justify-between items-center">
+
+            <p class="text-gray-700 text-lg">
+              • Advanced Course
+            </p>
+
+            <button class="text-green-600 font-bold text-lg hover:underline">
+              View Details
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Slider Dots -->
+    <div class="swiper-pagination mt-12 p-5"></div>
+
+  </div>
+
+</div>
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  var swiper = new Swiper(".mySwiper", {
+
+    slidesPerView: 3,
+    spaceBetween: 40,
+    loop: true,
+
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+
+    breakpoints: {
+
+      0: {
+        slidesPerView: 1,
+      },
+
+      768: {
+        slidesPerView: 2,
+      },
+
+      1024: {
+        slidesPerView: 3,
+      },
+
+    },
+
+  });
+</script>
+
+<div class="flex justify-center items-center py-10">
+    
+    <h1 class="text-6xl font-extrabold text-black text-center">
+        Browse Reviews
+    </h1>
+
+</div>
+
+<marquee class="mb-5" behavior="scroll" direction="left" scrollamount="6">
+
+  <div class="flex gap-8 w-max ">
+
+    <!-- Box 1 -->
+    <div class="bg-white border-2 border-black rounded-3xl p-12 w-[800px]">
+      <div class="flex items-center gap-8">
+        <img class="w-32 h-32 rounded-full object-cover border-2 border-purple-300"
+          src="man with glasses.avif" />
+
+        <div class="flex flex-col">
+          <h1 class="text-4xl font-bold text-gray-800 mb-1">Mujtaba Khan</h1>
+          <div class="flex text-yellow-400 text-2xl mb-3">★★★★★</div>
+          <p class="text-gray-600 text-base leading-relaxed">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Box 2 -->
+    <div class="bg-white border-2 border-black rounded-3xl p-12 w-[800px]">
+      <div class="flex items-center gap-8">
+        <img class="w-32 h-32 rounded-full object-cover border-2 border-purple-300"
+          src="man with brown colour.webp" />
+
+        <div class="flex flex-col">
+          <h1 class="text-4xl font-bold text-gray-800 mb-1">david</h1>
+          <div class="flex text-yellow-400 text-2xl mb-3">★★★★★</div>
+          <p class="text-gray-600 text-base leading-relaxed">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Box 3 -->
+    <div class="bg-white border-2 border-black rounded-3xl p-12 w-[800px]">
+      <div class="flex items-center gap-8">
+        <img class="w-32 h-32 rounded-full object-cover border-2 border-purple-300"
+          src="man with cap.avif" />
+
+        <div class="flex flex-col">
+          <h1 class="text-4xl font-bold text-gray-800 mb-1">Abrar Khan</h1>
+          <div class="flex text-yellow-400 text-2xl mb-3">★★★★★</div>
+          <p class="text-gray-600 text-base leading-relaxed">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</marquee>
+
+
+<marquee class="mb-20" behavior="scroll" direction="left" scrollamount="6">
+
+  <div class="flex gap-8 w-max">
+
+    <!-- Box 1 -->
+    <div class="bg-white border-2 border-black rounded-3xl p-12 w-[800px]">
+      <div class="flex items-center gap-8">
+        <img class="w-32 h-32 rounded-full object-cover border-2 border-purple-300"
+          src="man with glasses.avif" />
+
+        <div class="flex flex-col">
+          <h1 class="text-4xl font-bold text-gray-800 mb-1">Mujtaba Khan</h1>
+          <div class="flex text-yellow-400 text-2xl mb-3">★★★★★</div>
+          <p class="text-gray-600 text-base leading-relaxed">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Box 2 -->
+    <div class="bg-white border-2 border-black rounded-3xl p-12 w-[800px]">
+      <div class="flex items-center gap-8">
+        <img class="w-32 h-32 rounded-full object-cover border-2 border-purple-300"
+          src="man with brown colour.webp" />
+
+        <div class="flex flex-col">
+          <h1 class="text-4xl font-bold text-gray-800 mb-1">david</h1>
+          <div class="flex text-yellow-400 text-2xl mb-3">★★★★★</div>
+          <p class="text-gray-600 text-base leading-relaxed">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Box 3 -->
+    <div class="bg-white border-2 border-black rounded-3xl p-12 w-[800px]">
+      <div class="flex items-center gap-8">
+        <img class="w-32 h-32 rounded-full object-cover border-2 border-purple-300"
+          src="man with cap.avif" />
+
+        <div class="flex flex-col">
+          <h1 class="text-4xl font-bold text-gray-800 mb-1">Abrar Khan</h1>
+          <div class="flex text-yellow-400 text-2xl mb-3">★★★★★</div>
+          <p class="text-gray-600 text-base leading-relaxed">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</marquee>
+
+<!-- FOOTER -->
+<div class="bg-black text-white p-10 ">
+  <div class="flex flex-col md:flex-row justify-between gap-8">
+
+    <div>
+      <h1 class="text-2xl font-bold mb-3 text-green-500">Ed Reviews</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    </div>
+
+    <div>
+      <h1 class="text-xl font-bold mb-2 text-2xl text-green-500">Company</h1>
+      <p>Home<br>About<br>Services<br>Features</p>
+    </div>
+
+    <div>
+      <h1 class="text-xl font-bold mb-2 text-green-500">Support</h1>
+      <p>pricing<br>videos</p>
+    </div>
+
+    <div>
+  <h1 class="text-2xl font-bold mb-4 text-green-500">
+    Contact Us
+  </h1>
+
+
+  <!-- Phone -->
+  <div class="flex items-center gap-3 mb-3">
+    <img class="w-6 h-6" src="telephone.png" alt="phone">
+    <p class="text-white">+92 300 1234567</p>
+  </div>
+
+  <!-- Email -->
+  <div class="flex items-center gap-3 mb-3">
+    <img class="w-6 h-6" src="gmail.png" alt="email">
+    <p class="text-white">info@example.com</p>
+  </div>
+
+  <!-- Location -->
+  <div class="flex items-center gap-3">
+    <img class="w-6 h-6" src="placeholder.png" alt="location">
+    <p class="text-white">Nawabshah, Pakistan</p>
+  </div>
+
+</div>
+
+  </div>
+
+  <!-- Social Icons -->
+  <div class="flex justify-center gap-6 mt-8">
+    <img class="w-8 h-8 hover:scale-110 transition" src="facebook.png">
+    <img class="w-8 h-8 hover:scale-110 transition" src="twitter.png">
+    <img class="w-8 h-8 hover:scale-110 transition" src="instagram.jpg">
+  </div>
+
+  <div class="text-center mt-6">
+    <h5>
+      copyright @2020 all rights reserved | 
+      <span class="text-blue-500">Muzammil Khan</span>
+    </h5>
+  </div>
+</div>
+
+
+</body>
+</html>
